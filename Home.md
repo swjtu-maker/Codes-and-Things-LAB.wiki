@@ -5,6 +5,7 @@
 
 ## 项目Projects： 
 * [凿物网](zaowu_net)
+* [基于单板机的嵌入式SLAM机器人定位导航模块研究](SLAM-Module)
 
 
 
