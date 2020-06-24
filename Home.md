@@ -10,6 +10,9 @@
 * [基于视觉的城市轨道交通人流量预警和疏导系统](Vision-based-early-warning-and-dredging-system-for-urban-rail)
 * [RAGLINK列车模拟器](https://github.com/TSDArthur/RAGLINK)
 * [创客门禁](makerlock)
+* [桥梁监测系统](BridgeDataSystem)
+* [地质应力试验测量装置](geologic-stress-test-kit)
+
 
 ## 社群
 * 西南交通大学创客空间  
