@@ -14,6 +14,7 @@
 * [地质应力试验测量装置](geologic-stress-test-kit)
 * [大数据资源分析检索应用平台](bigdata-system)
 * [野外生态监测监测](wild-echosystem-monitor)
+* [创客电动汽车平台](maker-e-car)
 
 
 
