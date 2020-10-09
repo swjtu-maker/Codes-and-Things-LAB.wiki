@@ -12,7 +12,7 @@
 * [创客门禁](makerlock)
 * [桥梁监测系统](BridgeDataSystem)
 * [地质应力试验测量装置](geologic-stress-test-kit)
-* [大数据分析应用平台](bigdata-system)
+* [大数据资源分析检索应用平台](bigdata-system)
 
 
 
