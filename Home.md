@@ -15,9 +15,9 @@
 * [大数据资源分析检索应用平台](bigdata-system)
 * [野外生态监测监测](wild-echosystem-monitor)
 * [创客电动汽车平台](maker-e-car)
-
-
-
+* [项目制教学信息系统](pbl-information-system)
+* [野外树围无线监测仪](tree-girth-surveyor)
+* [户外骑行团队心率、gps、监测系统](bike-data-logger)
 
 ## 社群
 * 西南交通大学创客空间  
