@@ -18,6 +18,7 @@
 * [项目制教学信息系统](pbl-information-system)
 * [野外树围无线监测仪](tree-girth-surveyor)
 * [户外骑行团队心率、gps、监测系统](bike-data-logger)
+* [可编程灯箱](https://zaowu.fun/p/5ffd12a436531447f6c5b2e5)
 
 ## 社群
 * 西南交通大学创客空间  
