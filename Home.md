@@ -5,6 +5,8 @@
 
 ## 项目Projects： 
 * [凿物网](zaowu_net)
+* [海洋废弃渔具改造](sea-tools-reuse)
+* [海龟救助系统](back2sea)
 * [基于单板机的嵌入式SLAM机器人定位导航模块研究](SLAM-Module)
 * [自行车数字媒体交互系统](Bicycle-Digital-Media-Interactive-System)
 * [基于视觉的城市轨道交通人流量预警和疏导系统](Vision-based-early-warning-and-dredging-system-for-urban-rail)
