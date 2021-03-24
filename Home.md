@@ -22,6 +22,9 @@
 * [户外骑行团队心率、gps、监测系统](bike-data-logger)
 * [可编程灯箱套件](https://zaowu.fun/p/5ffd12a436531447f6c5b2e5)
 * [开源硬件创新套件](arduino-inno-kit)
+* [手势识别与人机交互系统](gesture-interactive-system)
+* [基于视觉的无接触疲劳检测](vision-tired-surveyor)
+* [特种车辆检测和北斗终端](vehicular-sensor-beidou-terminal)
 
 ## 社群
 * 西南交通大学创客空间  
