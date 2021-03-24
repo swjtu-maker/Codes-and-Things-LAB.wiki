@@ -32,5 +32,6 @@
 * [西南交通大学老龄关怀创新小组](https://github.com/SWJTU-Aged-Care-Innovation-Group) 
 
 ## 长期研究领域
-* [认知系统工程与人机交互](CSE-HCI)。
+* [认知系统工程与人机交互](CSE-HCI)
 * [态势感知与人机交互](SA-HCI)
+* [创新教育](Innovation-Education)
