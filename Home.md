@@ -25,6 +25,7 @@
 * [手势识别与人机交互系统](gesture-interactive-system)
 * [基于视觉的无接触疲劳检测](vision-tired-surveyor)
 * [特种车辆检测和北斗终端](vehicular-sensor-beidou-terminal)
+* [基于IMU的车辆姿态检测仪](IMU-vehicle-attitude-recorder)
 
 ## 社群
 * 西南交通大学创客空间  
