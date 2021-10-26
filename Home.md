@@ -31,6 +31,7 @@
 * [基于传感器阵列的压力垫](pressure-sensor-matrix-pad)
 * [藏区旅行者的副仪表盘](explorer-HMI)2021Makerfaire
 * [ROS-Serial-Hub](ROS-Serial-Hub)2021Makerfaire
+* [电机火花识别系统](Spark-detect-system)2021Makerfaire
 
 ## 社群
 * 西南交通大学创客空间  
