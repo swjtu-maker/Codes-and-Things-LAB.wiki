@@ -7,7 +7,7 @@
 
 ## 项目Projects： 
 * [凿物网](zaowu_net) 2016Makerfaire 2021Makerfaire
-* [海洋废弃渔具改造](sea-tools-reuse)2021Makerfaire
+* [海洋废弃渔具改造](sea-tools-reuse) [海笑屋](sea-hourse) [海笑积木](sea-lego)22021Makerfaire
 * [海龟救助系统](back2sea)2021Makerfaire
 * [ROS养老服务机器人](aged-robot)2021Makerfaire
 * [自行车数字媒体交互系统](Bicycle-Digital-Media-Interactive-System)
