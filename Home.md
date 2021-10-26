@@ -30,6 +30,7 @@
 * [基于IMU的车辆姿态检测仪](IMU-vehicle-attitude-recorder)
 * [基于传感器阵列的压力垫](pressure-sensor-matrix-pad)
 * [藏区旅行者的副仪表盘](explorer-HMI)
+* [ROS-Serial-Hub]
 
 ## 社群
 * 西南交通大学创客空间  
