@@ -3,7 +3,7 @@
 涉及领域有：可视化、数据、交互、网络、计算、设计、开源、linux、电子、3d打印、cnc、老龄科学、智慧土木、智慧农业等。
 
 ## 课程Course：
-* [从代码到实物：造你所想](codes2things_course)
+* [从代码到实物：造你所想](codes2things_course) 2021Makerfaire
 
 ## 项目Projects： 
 * [凿物网](zaowu_net) 2016Makerfaire 2021Makerfaire
